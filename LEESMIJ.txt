@@ -17,10 +17,7 @@ Teksten aanpassen
   met Ctrl+F. Pas alleen tekst aan, niet wat tussen < > staat.
 
 Contactformulier
-- Het formulier stuurt berichten via FormSubmit (formsubmit.co) naar
-  info@frisiapolymers.com.
-- Bij het allereerste bericht stuurt FormSubmit een activatiemail naar
-  info@frisiapolymers.com. Klik op de activatielink; pas daarna komen
-  berichten binnen.
-- Het formulier werkt alleen op de online site (frisiapolymers.com), niet
-  wanneer u index.html lokaal opent.
+- Het formulier verstuurt berichten via Web3Forms rechtstreeks naar
+  info@frisiapolymers.com. De sleutel staat al in index.html.
+- Het werkt op de online site (frisiapolymers.com). Opent u index.html
+  lokaal door te dubbelklikken, dan opent het formulier uw e-mailprogramma.
