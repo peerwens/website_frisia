@@ -3,22 +3,24 @@ Frisia Polymers – mini-website
 
 Openen
 - Dubbelklik op index.html. De website opent in uw browser.
-- De pagina's Company en Products zitten samen in dit ene bestand.
-- Alle afbeeldingen zitten in index.html zelf. Voor de lettertypes is een
-  internetverbinding nodig; zonder internet toont de browser een vervangletter.
+- Alle pagina's zitten in dit ene bestand: Company, Products, Imprint en
+  Privacy statement (links onderaan).
+- Afbeeldingen en lettertypes zitten in index.html zelf. De site werkt dus
+  ook zonder internet en maakt geen verbinding met externe servers.
 
 Map "afbeeldingen"
-- Een losse kopie van het logo en de drie foto's, voor wie de site later
-  herbouwt of verder aanpast. index.html heeft deze map niet nodig.
+- Een losse kopie van het logo en de drie foto's. index.html heeft deze map
+  niet nodig.
 
 Teksten aanpassen
 - Open index.html in een code-editor (bv. Visual Studio Code) en zoek de tekst
   met Ctrl+F. Pas alleen tekst aan, niet wat tussen < > staat.
 
 Contactformulier
-- Het formulier verstuurt nog niets. Koppel het bij online plaatsing aan een
-  formulierdienst zoals Formspree, Web3Forms of Netlify Forms.
-
-Online zetten
-- Upload de map naar een webhost, of sleep ze naar app.netlify.com/drop
-  voor een gratis online versie.
+- Het formulier stuurt berichten via FormSubmit (formsubmit.co) naar
+  info@frisiapolymers.com.
+- Bij het allereerste bericht stuurt FormSubmit een activatiemail naar
+  info@frisiapolymers.com. Klik op de activatielink; pas daarna komen
+  berichten binnen.
+- Het formulier werkt alleen op de online site (frisiapolymers.com), niet
+  wanneer u index.html lokaal opent.
